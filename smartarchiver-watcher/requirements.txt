@@ -1,0 +1,4 @@
+watchdog>=6.0.0
+py7zr>=1.0.0
+rarfile>=4.0.0
+

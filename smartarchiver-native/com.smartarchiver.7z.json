@@ -1,0 +1,13 @@
+{
+  "name": "com.smartarchiver.7z",
+  "description": "SmartArchiver 7z native host",
+  "path": "C:\\Full\\Absolute\\Path\\to\\pythonw.exe",
+  "type": "stdio",
+  "args": [
+    "C:\\Full\\Absolute\\Path\\to\\smartarchiver-native\\compress_7z_host.py"
+  ],
+  "allowed_origins": [
+    "chrome-extension://__YOUR_EXTENSION_ID__/"
+  ]
+}
+

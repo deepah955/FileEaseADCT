@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "SmartArchiver Upload Assistant",
+  "version": "1.0.0",
+  "description": "Prompt to compress files (zip/gzip/7z) before upload and swap the payload.",
+  "permissions": ["scripting", "activeTab", "nativeMessaging"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["fflate.min.js", "patch-network.js", "content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [{
+    "resources": ["fflate.min.js"],
+    "matches": ["<all_urls>"]
+  }]
+}
+
