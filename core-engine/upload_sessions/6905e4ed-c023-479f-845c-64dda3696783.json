@@ -1,0 +1,18 @@
+{
+  "session_id": "6905e4ed-c023-479f-845c-64dda3696783",
+  "file_name": "452.pdf",
+  "file_size": 2676747,
+  "total_chunks": 1,
+  "chunk_size": 5242880,
+  "uploaded_chunks": [
+    0
+  ],
+  "failed_chunks": [],
+  "checksums": {
+    "0": "1236f2176d1fbdb2e25ae3bb31f00e44"
+  },
+  "status": "completed",
+  "created_at": 1771510386.0305896,
+  "updated_at": 1771510388.1679184,
+  "output_file": "uploads\\452.pdf"
+}

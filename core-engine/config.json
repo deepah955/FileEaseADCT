@@ -1,0 +1,104 @@
+{
+  "system": {
+    "name": "FileEase Core Engine",
+    "version": "1.0.0",
+    "description": "Event-Driven Automated File Processing System"
+  },
+  
+  "upload_api": {
+    "host": "0.0.0.0",
+    "port": 8000,
+    "upload_dir": "uploads",
+    "temp_chunks_dir": "temp_chunks",
+    "sessions_dir": "upload_sessions",
+    "max_file_size_mb": 5000,
+    "allowed_extensions": ["*"]
+  },
+  
+  "chunked_upload": {
+    "chunk_size_mb": 5,
+    "max_retries": 3,
+    "retry_delay_seconds": 2,
+    "checkpoint_dir": ".upload_checkpoints",
+    "timeout_seconds": 60
+  },
+  
+  "compression": {
+    "enabled": true,
+    "small_file_threshold_mb": 10,
+    "large_file_threshold_mb": 100,
+    "very_large_file_threshold_mb": 500,
+    "default_format": "zip",
+    "formats": {
+      "small_files": "7z",
+      "medium_files": "tar.gz",
+      "large_files": "zip",
+      "text_files": "7z",
+      "code_files": "tar.gz"
+    },
+    "skip_compressed_formats": [
+      ".jpg", ".jpeg", ".png", ".gif", ".webp",
+      ".mp4", ".avi", ".mkv", ".mov",
+      ".mp3", ".aac", ".ogg",
+      ".zip", ".7z", ".rar", ".gz", ".bz2",
+      ".pdf", ".docx", ".xlsx", ".pptx"
+    ]
+  },
+  
+  "network_monitoring": {
+    "enabled": true,
+    "check_interval_seconds": 5,
+    "timeout_seconds": 3,
+    "max_retries": 3,
+    "test_hosts": [
+      ["8.8.8.8", 53],
+      ["1.1.1.1", 53]
+    ],
+    "test_urls": [
+      "https://www.google.com",
+      "https://www.cloudflare.com"
+    ]
+  },
+  
+  "performance_monitoring": {
+    "enabled": true,
+    "sample_interval_seconds": 1,
+    "metrics_dir": "performance_metrics",
+    "export_reports": true,
+    "report_interval_hours": 24
+  },
+  
+  "file_watching": {
+    "enabled": true,
+    "watch_directories": [
+      "./watch_folder"
+    ],
+    "recursive": true,
+    "ignore_patterns": [
+      "*.tmp",
+      "*.temp",
+      ".git/*",
+      "node_modules/*",
+      "__pycache__/*"
+    ],
+    "file_ready_timeout_seconds": 60,
+    "file_ready_stable_checks": 3
+  },
+  
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "file": "core_engine.log",
+    "max_size_mb": 10,
+    "backup_count": 5
+  },
+  
+  "advanced": {
+    "auto_cleanup_compressed_files": true,
+    "auto_resume_on_startup": true,
+    "parallel_uploads": false,
+    "max_parallel_uploads": 3,
+    "bandwidth_limit_mbps": null,
+    "cpu_limit_percent": null
+  }
+}

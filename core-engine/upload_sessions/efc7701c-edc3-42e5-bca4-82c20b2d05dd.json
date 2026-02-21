@@ -1,0 +1,18 @@
+{
+  "session_id": "efc7701c-edc3-42e5-bca4-82c20b2d05dd",
+  "file_name": "22mic0108IDcard.pdf",
+  "file_size": 433791,
+  "total_chunks": 1,
+  "chunk_size": 5242880,
+  "uploaded_chunks": [
+    0
+  ],
+  "failed_chunks": [],
+  "checksums": {
+    "0": "510a86d50a4d7200002bda385aa249d8"
+  },
+  "status": "completed",
+  "created_at": 1771510377.2338755,
+  "updated_at": 1771510379.3355775,
+  "output_file": "uploads\\22mic0108IDcard.pdf"
+}

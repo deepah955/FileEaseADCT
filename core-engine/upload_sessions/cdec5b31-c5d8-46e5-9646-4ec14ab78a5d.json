@@ -1,0 +1,18 @@
+{
+  "session_id": "cdec5b31-c5d8-46e5-9646-4ec14ab78a5d",
+  "file_name": "445_rotated.pdf",
+  "file_size": 3897831,
+  "total_chunks": 1,
+  "chunk_size": 5242880,
+  "uploaded_chunks": [
+    0
+  ],
+  "failed_chunks": [],
+  "checksums": {
+    "0": "f09867ffaa99e00aeac61183ceafb347"
+  },
+  "status": "completed",
+  "created_at": 1771510381.5704987,
+  "updated_at": 1771510383.7389266,
+  "output_file": "uploads\\445_rotated.pdf"
+}

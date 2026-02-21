@@ -1,0 +1,18 @@
+{
+  "session_id": "d8ff9278-31f7-41b9-82b4-0cfffe28013b",
+  "file_name": "patent_test_sample.txt.tar.gz",
+  "file_size": 302909,
+  "total_chunks": 1,
+  "chunk_size": 5242880,
+  "uploaded_chunks": [
+    0
+  ],
+  "failed_chunks": [],
+  "checksums": {
+    "0": "b1a1b6298590aa3e110d0815edcc8c53"
+  },
+  "status": "completed",
+  "created_at": 1771600551.7999504,
+  "updated_at": 1771600553.880675,
+  "output_file": "uploads\\patent_test_sample.txt.tar.gz"
+}

@@ -1,0 +1,36 @@
+{
+  "session_id": "5049d127-eea6-4fbd-a06e-e5062f4c2a7b",
+  "file_name": "patent_test_sample.txt",
+  "file_size": 104000000,
+  "total_chunks": 10,
+  "chunk_size": 10485760,
+  "uploaded_chunks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "failed_chunks": [],
+  "checksums": {
+    "0": "887fb1fb683c82daa6dfd536b38bf786",
+    "1": "06a64486775d40b87cbfde120fbc0f74",
+    "2": "8de65ea81efbb2380a380d798f04a40c",
+    "3": "1640a2c24dd2e40b6c4196a22a6a2207",
+    "4": "fd30eec8b2f363629e6f80ff9b08670f",
+    "5": "7368175769951511adce77b0b3c0b58a",
+    "6": "06a890932e6c892284e1db125b9fcf44",
+    "7": "189eef0576267ea0177e5f6bbf064a1b",
+    "8": "68951cf36cdcd422af7a38f304d23cbe",
+    "9": "874b0c926655ead5fbaac92878c1cf3a"
+  },
+  "status": "completed",
+  "created_at": 1771600545.6647606,
+  "updated_at": 1771600549.82079,
+  "output_file": "uploads\\patent_test_sample.txt"
+}

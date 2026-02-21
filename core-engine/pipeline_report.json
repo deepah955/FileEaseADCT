@@ -1,0 +1,79 @@
+{
+  "timestamp": 1771523684.6901598,
+  "statistics": {
+    "pipeline": {
+      "files_processed": 1,
+      "files_compressed": 1,
+      "files_uploaded": 1,
+      "files_failed": 0,
+      "total_bytes_processed": 8324677508
+    },
+    "compression": {
+      "decisions_made": 0,
+      "compression_skipped": 0,
+      "compression_recommended": 0
+    },
+    "upload": {
+      "total_uploads": 1,
+      "successful_uploads": 1,
+      "failed_uploads": 0,
+      "resumed_uploads": 0,
+      "total_bytes_uploaded": 8325470646,
+      "total_chunks_uploaded": 1588,
+      "network_errors": 0
+    },
+    "performance": {
+      "total_compressions": 0,
+      "total_uploads": 0,
+      "total_bytes_compressed": 0,
+      "total_bytes_uploaded": 0,
+      "total_compression_time": 0,
+      "total_upload_time": 0,
+      "average_compression_ratio": 0,
+      "average_upload_speed_mbps": 0,
+      "network_interruptions": 0,
+      "successful_uploads": 0,
+      "failed_uploads": 0,
+      "bandwidth_savings": {
+        "total_original_mb": 0.0,
+        "total_compressed_mb": 0.0,
+        "bytes_saved_mb": 0.0,
+        "percent_saved": 0
+      },
+      "time_savings": {
+        "total_time_saved_seconds": 0,
+        "total_time_saved_minutes": 0.0,
+        "average_time_saved_per_file_seconds": 0
+      },
+      "current_cpu_percent": 11.0,
+      "current_memory": {
+        "total_mb": 16108.4921875,
+        "used_mb": 8594.6015625,
+        "available_mb": 7513.890625,
+        "percent": 53.4
+      },
+      "current_network": {
+        "bytes_sent": 271183483,
+        "bytes_received": 423305971,
+        "bytes_sent_delta_mb": 56.276286125183105,
+        "bytes_received_delta_mb": 32.112521171569824,
+        "packets_sent": 183655,
+        "packets_received": 1022103,
+        "errors": 0,
+        "drops": 0
+      }
+    },
+    "network": {
+      "total_checks": 571,
+      "successful_checks": 360,
+      "failed_checks": 211,
+      "disconnection_events": 1,
+      "reconnection_events": 0,
+      "unstable_events": 0,
+      "total_downtime_seconds": 0,
+      "last_check_time": 1771523678.0389965,
+      "average_latency_ms": 41.96524620056152,
+      "success_rate": 63.04728546409807
+    }
+  }
+}

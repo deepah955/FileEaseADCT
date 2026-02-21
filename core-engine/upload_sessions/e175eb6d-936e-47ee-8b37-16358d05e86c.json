@@ -1,0 +1,18 @@
+{
+  "session_id": "e175eb6d-936e-47ee-8b37-16358d05e86c",
+  "file_name": "R_A_Deepah_Prakaash_Resume1.pdf",
+  "file_size": 188040,
+  "total_chunks": 1,
+  "chunk_size": 5242880,
+  "uploaded_chunks": [
+    0
+  ],
+  "failed_chunks": [],
+  "checksums": {
+    "0": "5cb6d843a1c358fe084665f416594d70"
+  },
+  "status": "completed",
+  "created_at": 1771422245.1229937,
+  "updated_at": 1771422245.155325,
+  "output_file": "uploads\\R_A_Deepah_Prakaash_Resume1.pdf"
+}

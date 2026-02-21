@@ -1,0 +1,42 @@
+{
+  "session_id": "520f95ab-445f-401a-b71b-38f9ea0d0ff6",
+  "file_name": "sample-3.tar",
+  "file_size": 67871744,
+  "total_chunks": 13,
+  "chunk_size": 5242880,
+  "uploaded_chunks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "failed_chunks": [],
+  "checksums": {
+    "0": "dc50c5f4fbf376baf683de27b112e940",
+    "1": "7e9f1ee9bd4c461730ea35791365229f",
+    "2": "496c04201bc05a8fe0861671cb67806e",
+    "3": "30f0296f7dc35ba876e8b10e62c445d1",
+    "4": "280267384178ef28b3cf26f828ff62c6",
+    "5": "b0b8ecee26fffda8260f29cefcd0c7eb",
+    "6": "9c4027670f8e52fcc798712c36e76439",
+    "7": "6d7048d20bd860969533b52e0affa621",
+    "8": "33cf54f6b34ea0359dcb225a11084699",
+    "9": "461b878ea352f73bb77c311e4c11c7d9",
+    "10": "2ceb6f175023173a04a427a2577fbf4b",
+    "11": "5ce2c030a92d8182d07729f5f77b2206",
+    "12": "626b42c5e2b2d2c16055514d81f54e5c"
+  },
+  "status": "completed",
+  "created_at": 1771422332.5337079,
+  "updated_at": 1771422333.552502,
+  "output_file": "uploads\\sample-3.tar"
+}

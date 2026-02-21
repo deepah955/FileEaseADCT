@@ -1,0 +1,26 @@
+{
+  "session_id": "513addc3-58e4-43df-a99c-fc1f45f9d34d",
+  "file_name": "sample-3.zip",
+  "file_size": 20978735,
+  "total_chunks": 5,
+  "chunk_size": 5242880,
+  "uploaded_chunks": [
+    4,
+    0,
+    1,
+    2,
+    3
+  ],
+  "failed_chunks": [],
+  "checksums": {
+    "4": "2597c18dd74b79b12321d23913b2154e",
+    "0": "947a94105342e85eaa67cbe62f54ebe7",
+    "1": "3db02026f010f6c9d44b5dd7c81720bb",
+    "2": "6ba9da44bba897bb4a974ba66428a6a2",
+    "3": "256a42624162127fa73b1e0f26f8d7dc"
+  },
+  "status": "completed",
+  "created_at": 1771516887.849168,
+  "updated_at": 1771516890.4095788,
+  "output_file": "uploads\\sample-3.zip"
+}

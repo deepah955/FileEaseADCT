@@ -1,0 +1,18 @@
+{
+  "session_id": "9e50f452-f9cf-434b-801b-9e647df61ae4",
+  "file_name": "patent_test_sample.txt.7z",
+  "file_size": 667,
+  "total_chunks": 1,
+  "chunk_size": 5242880,
+  "uploaded_chunks": [
+    0
+  ],
+  "failed_chunks": [],
+  "checksums": {
+    "0": "8df99ffbf099054356973d53fcd07475"
+  },
+  "status": "completed",
+  "created_at": 1771600326.1656432,
+  "updated_at": 1771600328.2273486,
+  "output_file": "uploads\\patent_test_sample.txt.7z"
+}
